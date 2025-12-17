@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  * {
+    @apply border-slate-200;
+  }
+
+  body {
+    @apply bg-slate-950 text-slate-100;
+  }
+
+  ::selection {
+    @apply bg-orange-500/30;
+  }
+}
+
+@layer components {
+  .fpt-shell {
+    @apply min-h-full bg-slate-950 text-slate-100;
+  }
+
+  .fpt-bg {
+    background:
+      radial-gradient(1100px circle at 30% 10%, rgba(249, 115, 22, 0.35), transparent 55%),
+      radial-gradient(900px circle at 80% 20%, rgba(236, 72, 153, 0.25), transparent 55%),
+      radial-gradient(1000px circle at 55% 95%, rgba(59, 130, 246, 0.22), transparent 60%),
+      linear-gradient(to bottom, rgb(15 23 42), rgb(2 6 23));
+  }
+
+  .fpt-card {
+    @apply rounded-2xl border border-white/10 bg-white/5 shadow-[0_1px_0_0_rgba(255,255,255,0.06)] backdrop-blur;
+  }
+
+  .fpt-card-solid {
+    @apply rounded-2xl border border-white/10 bg-white/5 shadow-[0_25px_60px_-45px_rgba(0,0,0,0.8)] backdrop-blur;
+  }
+
+  .fpt-input {
+    @apply w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-100 placeholder:text-white/50 outline-none ring-orange-500/25 transition focus:border-orange-400/60 focus:ring-4;
+  }
+
+  .fpt-label {
+    @apply text-sm font-medium text-white/85;
+  }
+
+  .fpt-btn {
+    @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-orange-500 to-pink-500 px-4 py-2 text-sm font-semibold text-white shadow-[0_20px_50px_-30px_rgba(249,115,22,0.9)] transition hover:opacity-95 active:translate-y-px disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .fpt-btn-secondary {
+    @apply inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold text-white/90 backdrop-blur transition hover:bg-white/10 active:translate-y-px disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .fpt-nav-item {
+    @apply flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium text-white/75 transition hover:bg-white/10 hover:text-white;
+  }
+
+  .fpt-nav-item-active {
+    @apply bg-white/10 text-white shadow-[inset_0_0_0_1px_rgba(249,115,22,0.35)];
+  }
+
+  .lb-shell {
+    @apply min-h-full bg-white text-slate-900;
+  }
+
+  .lb-container {
+    @apply mx-auto w-full max-w-7xl px-4;
+  }
+
+  .lb-header {
+    @apply sticky top-0 z-50 border-b border-slate-200 bg-white/80 text-slate-900 backdrop-blur;
+  }
+
+  .lb-nav {
+    @apply hidden items-center gap-2 text-sm md:flex;
+  }
+
+  .lb-nav-link {
+    @apply rounded-full px-3 py-1.5 text-slate-700 hover:bg-slate-100 hover:text-slate-900;
+  }
+
+  .lb-nav-link-active {
+    @apply bg-slate-900 text-white hover:bg-slate-900 hover:text-white;
+  }
+
+  .lb-btn {
+    @apply inline-flex items-center justify-center rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-[0_18px_40px_-28px_rgba(0,0,0,0.65)] hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .lb-btn-primary {
+    @apply bg-gradient-to-r from-orange-500 to-pink-500 shadow-[0_18px_45px_-30px_rgba(249,115,22,0.85)];
+  }
+
+  .lb-btn-outline {
+    @apply inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .lb-card {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-[0_20px_60px_-55px_rgba(0,0,0,0.65)];
+  }
+
+  .lb-card-muted {
+    @apply rounded-2xl border border-slate-200 bg-slate-50;
+  }
+
+  .lb-badge {
+    @apply inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-700;
+  }
+
+  .lb-dropdown {
+    @apply absolute right-0 mt-2 w-56 overflow-hidden rounded-2xl border border-slate-200 bg-white text-slate-900 shadow-[0_30px_70px_-55px_rgba(0,0,0,0.65)];
+  }
+
+  .lb-dropdown-item {
+    @apply flex w-full items-center gap-3 px-4 py-3 text-sm font-semibold hover:bg-slate-50;
+  }
+
+  .lb-label {
+    @apply text-sm font-semibold text-slate-700;
+  }
+
+  .lb-input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm text-slate-900 outline-none ring-orange-200 placeholder:text-slate-400 focus:border-orange-300 focus:ring-4;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
